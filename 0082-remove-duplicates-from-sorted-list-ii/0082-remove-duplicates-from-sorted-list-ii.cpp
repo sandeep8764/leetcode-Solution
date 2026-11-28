@@ -11,31 +11,26 @@
 class Solution {
 public:
     ListNode* deleteDuplicates(ListNode* head) {
-        vector<int> ans;
-        ListNode* temp = head;
-        unordered_map<int, int> mp;
-        while (temp != nullptr) {
-            ans.push_back(temp->val);
-            mp[temp->val]++;
-            temp = temp->next;
-        }
-        // for the removal of the
-        // ans.erase(unique(ans.begin(), ans.end()));
-        // ans.erase(unique(ans.begin(), ans.end()), ans.end());
-
-        // now create the linked list
         ListNode* dummy = new ListNode(0);
-        ListNode* curr = dummy;
-        for (int x : ans) {
-            if (mp[x] == 1) {
-                curr->next = new ListNode(x);
+        dummy->next = head;
+
+        ListNode* pre = dummy;
+        ListNode* curr = head;
+        while (curr!=nullptr) {
+            if (curr->next != nullptr && curr->val == curr->next->val) {
+                int dub = curr->val;
+                while (curr!=nullptr && curr->val == dub) {
+                    curr = curr->next;
+                }
+                pre->next = curr;
+
+            } else {
+                pre = curr;
                 curr = curr->next;
             }
         }
         ListNode* result = dummy->next;
-
         delete dummy;
-
         return result;
     }
 };
