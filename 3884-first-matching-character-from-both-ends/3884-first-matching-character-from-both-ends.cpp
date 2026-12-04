@@ -1,15 +1,25 @@
+
 class Solution {
 public:
-int solve(int i,int n,string &s)
-{
-    if(i==n) return -1;
-        if(s[i]==s[n-i-1])return i;
-        return solve(i+1,n,s);
-
-}
     int firstMatchingIndex(string s) {
-        // now this using the reccursion 
-        int n=s.length();
-        return solve(0,n,s);
+
+        int n = s.size();
+
+        vector<int> indices(n);
+        iota(indices.begin(), indices.end(), 0);
+
+        auto it = find_if(
+            indices.begin(),
+            indices.end(),
+            [&](int i) {
+                return s[i] == s[n - i - 1];
+            }
+        );
+
+        if (it == indices.end()) {
+            return -1;
+        }
+
+        return *it;
     }
 };
