@@ -1,29 +1,25 @@
 class Solution {
 public:
-    vector<int> arrayChange(vector<int>& nums,
-                            vector<vector<int>>& op) {
-
-        int n = nums.size();
-        int n2 = op.size();
-
-        // map for the nums
+    vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
+        // step 01 create the Hashmap for the store the number and it sindex 
 
         unordered_map<int, int> mp;
-
-            for (int i = 0; i < n; i++) {
+        for(int i=0;i<nums.size();i++)
+        {
             mp[nums[i]]=i;
         }
-        for (int i = 0; i < n2; i++) {
-            int oldval=op[i][0];
-            int newval=op[i][1];
-            if(mp.find(oldval)!=mp.end())
-            {
-                int idx = mp[oldval];
-                nums[idx] = newval;   // Update the value in the array
-                mp[newval] = idx;     // Update the map with the new value's index
-                mp.erase(oldval);     // Remove the old 
-            }
-        }
+        // now perform the operation on th earrays 
+       for(auto &it:operations)
+       {
+        int old_value=it[0];
+        int new_value=it[1];
+        int index=mp[old_value];
+        // Update the hashmap 
+        mp.erase(old_value);
+        mp[new_value]=index;
+        nums[index]=new_value;
+       }
        return nums;
+
     }
 };
