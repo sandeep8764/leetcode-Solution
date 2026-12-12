@@ -11,15 +11,27 @@
  */
 class Solution {
 public:
-
     TreeNode* invertTree(TreeNode* root) {
+        // method 02 using the BFS 
         if(root==nullptr) return nullptr;
-        // swap the left child with the right child 
-        swap(root->left,root->right);
-        // reccursiv ecalling 
-        invertTree(root->left);
-        // recurive th ecalling for the rightchild
-        invertTree(root->right);
+        queue<TreeNode*> pq;
+        pq.push(root);
+
+        while(!pq.empty())
+        {
+            TreeNode* node=pq.front();
+            pq.pop();
+            swap(node->left, node->right);
+            if(node->left!=nullptr)
+            {
+                pq.push(node->left);
+            }
+            if(node->right!=nullptr)
+            {
+                pq.push(node->right);
+            }
+
+        }
         return root;
         
     }
