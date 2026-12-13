@@ -11,46 +11,26 @@
  */
 class Solution {
 public:
-    TreeNode* reverseOddLevels(TreeNode* root) {
-        // so we have to reverse the odd levels of the Binary tree
-        if(root==nullptr) return  nullptr;
-        queue<TreeNode*> q;
-        q.push(root);
-        int level=0;
-        while(!q.empty())
-        {
-            int n=q.size();
-            vector<TreeNode*> nodes;
-            for(int i=0;i<n;i++)
-            {
-                TreeNode* node = q.front();
-                q.pop();
-                nodes.push_back(node);
-                if(node->left)
-                {
-                    q.push(node->left);
-                }
-                if(node->right)
-                {
-                    q.push(node->right);
-                }
-
-            }
-            // reverse the node values at the odd level 
-            if(level%2==1)
-            {
-                int l=0;
-                int r=nodes.size()-1;
-                while(l<r)
-                {
-                    swap(nodes[l]->val,nodes[r]->val);
-                    l++;
-                    r--;
-                }
-            }
-            level++;
+void dfs(TreeNode* left,TreeNode* right,int level)
+{
+    // base case condition 
+    if(left==nullptr|| right==nullptr)
+    {
+        return ;
+    }
+     // Reverse values at odd levels
+        if(level % 2 == 1) {
+            swap(left->val, right->val);
         }
-        return root;
+    // now reccursive call 
+    dfs(left->left, right->right,level+1);
+    dfs(left->right, right->left,level+1);
+
+}
+    TreeNode* reverseOddLevels(TreeNode* root) {
+        if(root==nullptr) return nullptr;
+         dfs(root->left, root->right, 1);
+         return root;
 
         
     }
