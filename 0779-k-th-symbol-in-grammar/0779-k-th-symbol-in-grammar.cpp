@@ -7,7 +7,9 @@ public:
         // now at the n the rows ekemenst are 2^(n-1)
 
         if(n==1) return 0;
-        int mid=1<< (n-2);
+        // int mid=1<< (n-2);
+        int length=pow(2,n-1);
+        int mid=length/2;
         if(k<=mid)
         {
             return kthGrammar(n-1,k);
