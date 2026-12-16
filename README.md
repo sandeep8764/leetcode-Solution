@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/sandeep8764/leetcode-Solution/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sandeep8764/leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3917-count-indices-with-opposite-parity](https://github.com/sandeep8764/leetcode-Solution/tree/master/3917-count-indices-with-opposite-parity) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Hash Table
 |  |
 | ------- |
@@ -366,6 +367,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sandeep8764/leetcode-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeep8764/leetcode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Combinatorics
 |  |
 | ------- |
@@ -407,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/sandeep8764/leetcode-Solution/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeep8764/leetcode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Binary Search
 |  |
 | ------- |
