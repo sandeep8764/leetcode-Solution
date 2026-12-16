@@ -1,29 +1,39 @@
 class Solution {
 public:
     int largestInteger(int num) {
-        vector<int> ans;
-        int start = num;
-        while (start > 0) {
-            int rem = start % 10; // gives the remainder 4
-            ans.push_back(rem);
-            start = start / 10;
+        // method 02 is suing th eheap for the ven and odd
+
+        vector<int> digits;
+        while (num > 0) {
+            int rem = num % 10;
+            num = num / 10;
+            digits.push_back(rem);
         }
-        reverse(ans.begin(), ans.end());
-        int n=ans.size();
-        for (int i = 0; i < n; i++) {
-            for (int j = i + 1; j < n; j++) {
-                // Swap if both digits are even or both are odd, and ans[j] is larger
-                if ((ans[i] % 2 == ans[j] % 2) && ans[j] > ans[i]) {
-                    swap(ans[i], ans[j]);
-                }
+        reverse(digits.begin(), digits.end());
+        priority_queue<int> maxheap_even;
+        priority_queue<int> maxheap_odd;
+
+        for (int x : digits) {
+            if (x % 2 == 0) {
+                maxheap_even.push(x);
+
+            } else {
+                maxheap_odd.push(x);
             }
         }
-        int ans1 = 0;
-        for(int x:ans)
-        {
-            ans1=ans1*10+x;
-        
+        int result = 0;
+        for (int x : digits) {
+            if (x % 2 == 0) {
+
+                result = 10 * result + maxheap_even.top();
+                maxheap_even.pop();
+            }
+
+            else {
+                result = 10 * result + maxheap_odd.top();
+                maxheap_odd.pop();
+            }
         }
-        return ans1;
+        return result;
     }
 };
