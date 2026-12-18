@@ -2,38 +2,20 @@ class Solution {
 public:
     vector<int> pivotArray(vector<int>& nums, int pivot) {
         int n=nums.size();
-        vector<int> less;
-        vector<int> pivot1;
-        vector<int> greater;
-        for(int x:nums)
+        vector<int> ans(n, pivot);
+        int left=0;
+        int right=n-1;
+        for(int i=0,j=n-1;i<n;i++,j--)
         {
-            if(x<pivot)
+            if(nums[i]<pivot)
             {
-                less.push_back(x);
+                ans[left++]=nums[i];
             }
-            else if(x>pivot)
+            if(nums[j]>pivot)
             {
-                greater.push_back(x);
+                ans[right--]=nums[j];
             }
-            else
-            {
-                pivot1.push_back(x);
-            }
-        }
-        vector<int> ans;
-        for(int x:less)
-        {
-            ans.push_back(x);
-        }
-        for(int x:pivot1)
-        {
-            ans.push_back(x);
-        }
-        for(int x:greater)
-        {
-            ans.push_back(x);
         }
         return ans;
-        
     }
 };
