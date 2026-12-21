@@ -18,10 +18,10 @@ public:
                 i++;
             }
         }
-        // if (i == s.length() - 1)
-        //     return true;
-        // else
-        //     return false;
-        return i==s.length();
+        if (i == s.length() )
+            return true;
+        else
+            return false;
+        // return i==s.length();
     }
 };
