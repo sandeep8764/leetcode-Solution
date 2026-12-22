@@ -85,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2085-count-common-words-with-one-occurrence](https://github.com/sandeep8764/leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/sandeep8764/leetcode-Solution/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sandeep8764/leetcode-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep8764/leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/sandeep8764/leetcode-Solution/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
 | [3884-first-matching-character-from-both-ends](https://github.com/sandeep8764/leetcode-Solution/tree/master/3884-first-matching-character-from-both-ends) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/sandeep8764/leetcode-Solution/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sandeep8764/leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sandeep8764/leetcode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep8764/leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/sandeep8764/leetcode-Solution/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
 | [3761-minimum-absolute-distance-between-mirror-pairs](https://github.com/sandeep8764/leetcode-Solution/tree/master/3761-minimum-absolute-distance-between-mirror-pairs) |
 | [3784-minimum-deletion-cost-to-make-all-characters-equal](https://github.com/sandeep8764/leetcode-Solution/tree/master/3784-minimum-deletion-cost-to-make-all-characters-equal) |
@@ -418,6 +420,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/sandeep8764/leetcode-Solution/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sandeep8764/leetcode-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep8764/leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeep8764/leetcode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Combinatorics
@@ -467,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2500-delete-greatest-value-in-each-row](https://github.com/sandeep8764/leetcode-Solution/tree/master/2500-delete-greatest-value-in-each-row) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2974-minimum-number-game](https://github.com/sandeep8764/leetcode-Solution/tree/master/2974-minimum-number-game) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep8764/leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sandeep8764/leetcode-Solution/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Binary Search
@@ -630,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/sandeep8764/leetcode-Solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/sandeep8764/leetcode-Solution/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2404-most-frequent-even-element](https://github.com/sandeep8764/leetcode-Solution/tree/master/2404-most-frequent-even-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/sandeep8764/leetcode-Solution/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Design
 |  |
 | ------- |
