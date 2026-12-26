@@ -276,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2733-neither-minimum-nor-maximum](https://github.com/sandeep8764/leetcode-Solution/tree/master/2733-neither-minimum-nor-maximum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2974-minimum-number-game](https://github.com/sandeep8764/leetcode-Solution/tree/master/2974-minimum-number-game) |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3275-k-th-nearest-obstacle-queries](https://github.com/sandeep8764/leetcode-Solution/tree/master/3275-k-th-nearest-obstacle-queries) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/3314-construct-the-minimum-bitwise-array-i) |
