@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/sandeep8764/leetcode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sandeep8764/leetcode-Solution/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sandeep8764/leetcode-Solution/tree/master/3483-unique-3-digit-even-numbers) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3599-partition-array-to-minimize-xor](https://github.com/sandeep8764/leetcode-Solution/tree/master/3599-partition-array-to-minimize-xor) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/sandeep8764/leetcode-Solution/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3693-climbing-stairs-ii](https://github.com/sandeep8764/leetcode-Solution/tree/master/3693-climbing-stairs-ii) |
@@ -417,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/sandeep8764/leetcode-Solution/tree/master/2262-total-appeal-of-a-string) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/sandeep8764/leetcode-Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/sandeep8764/leetcode-Solution/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3599-partition-array-to-minimize-xor](https://github.com/sandeep8764/leetcode-Solution/tree/master/3599-partition-array-to-minimize-xor) |
 | [3693-climbing-stairs-ii](https://github.com/sandeep8764/leetcode-Solution/tree/master/3693-climbing-stairs-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sandeep8764/leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -638,6 +640,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/sandeep8764/leetcode-Solution/tree/master/0797-all-paths-from-source-to-target) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/sandeep8764/leetcode-Solution/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1971-find-if-path-exists-in-graph](https://github.com/sandeep8764/leetcode-Solution/tree/master/1971-find-if-path-exists-in-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -681,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3307-find-the-k-th-character-in-string-game-ii](https://github.com/sandeep8764/leetcode-Solution/tree/master/3307-find-the-k-th-character-in-string-game-ii) |
 | [3314-construct-the-minimum-bitwise-array-i](https://github.com/sandeep8764/leetcode-Solution/tree/master/3314-construct-the-minimum-bitwise-array-i) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3599-partition-array-to-minimize-xor](https://github.com/sandeep8764/leetcode-Solution/tree/master/3599-partition-array-to-minimize-xor) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sandeep8764/leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Shortest Path
@@ -758,4 +762,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/sandeep8764/leetcode-Solution/tree/master/0319-bulb-switcher) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/sandeep8764/leetcode-Solution/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
