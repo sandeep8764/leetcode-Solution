@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/sandeep8764/leetcode-Solution/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sandeep8764/leetcode-Solution/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3917-count-indices-with-opposite-parity](https://github.com/sandeep8764/leetcode-Solution/tree/master/3917-count-indices-with-opposite-parity) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sandeep8764/leetcode-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/sandeep8764/leetcode-Solution/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Hash Table
 |  |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3364-minimum-positive-sum-subarray](https://github.com/sandeep8764/leetcode-Solution/tree/master/3364-minimum-positive-sum-subarray) |
 | [3599-partition-array-to-minimize-xor](https://github.com/sandeep8764/leetcode-Solution/tree/master/3599-partition-array-to-minimize-xor) |
 | [3729-count-distinct-subarrays-divisible-by-k-in-sorted-array](https://github.com/sandeep8764/leetcode-Solution/tree/master/3729-count-distinct-subarrays-divisible-by-k-in-sorted-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/sandeep8764/leetcode-Solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
