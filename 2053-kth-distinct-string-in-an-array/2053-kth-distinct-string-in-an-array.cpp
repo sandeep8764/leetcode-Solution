@@ -1,32 +1,27 @@
 class Solution {
 public:
     string kthDistinct(vector<string>& arr, int k) {
-        int n=arr.size();
-        unordered_map<string , int> mp;
-
-        for(int i=0;i<n;i++)
+        // first put all char in Set
+        unordered_map<string ,int> mp;
+        for(const string &s:arr)
         {
-            mp[arr[i]]++;// basically count the frequency of each wrods 
-
+            mp[s]++;
         }
-      
-        // for(auto it:mp)
-        // {
-        //     if(it.second==1 &&k>0)
-        //     {
-        //         ans.push_back(it.first);
-        //         k--;
-        //     }
-        // }
-        for(int i=0;i<n;i++)
+        priority_queue < pair<int, string>, vector<pair<int, string>>,
+            greater<pair<int, string>>> minheap;
+        for(int i=0;i<arr.size();i++)
         {
             if(mp[arr[i]]==1)
             {
-                k--;
-                if(k==0) return arr[i];
+                minheap.push({i,arr[i]});
             }
         }
-        return "";
+        while (!minheap.empty() && k > 1) {
+            minheap.pop();
+            k--;
+        }
         
+        // now use of the ternary operator 
+        return minheap.empty()?"":minheap.top().second;
     }
 };
